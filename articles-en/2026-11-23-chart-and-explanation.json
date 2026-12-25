@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-23-chart-and-explanation",
+  "type": "insight",
+  "publishDate": "2026-11-23",
+  "revision": 1,
+  "title": "What Can a Chart Tell You About a Change?",
+  "summary": "Once you see which way the line moved, write down what might explain the change.",
+  "readingMinutes": 2,
+  "category": "Reading Your Records",
+  "ctaTarget": "dashboard",
+  "ctaLabel": "Review Asset Trends on the Dashboard",
+  "body": "A rising last point on a chart can feel reassuring. A falling one can make you worry. A line makes the trend easy to see, but its shape alone cannot tell you what caused it.\n\n## Check the change before explaining it\n\nAn increase in Net Worth is something you recorded. Attributing it to a good investment decision takes more work. You may have saved more, paid down debt, or included a different set of Accounts in the total.\n\nThe asset trend in Assetory shows your overall position at the dates you recorded it. It does not track every deposit, withdrawal, and trade. To work out what changed between months, read the amounts you entered alongside your notes.\n\n## Leave room for an open question\n\nIf the cause is unclear, leave yourself a note to check it. Keep the older record as it was and use the new Snapshot note to distinguish verified changes from ones you cannot yet explain.\n\nThe market value trend in Investment also leaves the reasons for holding an asset open. Investment records and monthly asset Snapshots are independent. If the amounts differ, start by checking what each view includes and how you entered the amounts.\n\n## One question after reading the chart\n\nAfter looking at the direction of the line, ask how much of the change you have verified yourself. A clear record and a careful explanation will give you more to work with next month.\n\nThis article is educational material about interpreting records. It provides no trading signals and does not recommend any specific investment.",
+  "keyPoints": [
+    "A change in Net Worth is a recorded result. Its cause may still need checking.",
+    "The asset trend shows Snapshots rather than a complete transaction history.",
+    "Record verified changes and open questions in the new Snapshot note."
+  ],
+  "check": "Which parts of your explanation come from your records, and which are still guesses?"
+}

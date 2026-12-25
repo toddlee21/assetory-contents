@@ -1,0 +1,19 @@
+{
+  "id": "2027-03-23-whole-picture",
+  "type": "insight",
+  "publishDate": "2027-03-23",
+  "revision": 1,
+  "title": "Look Beyond the Holding That Gets Your Attention",
+  "summary": "Step back from the biggest price move and look at all your assets and liabilities together.",
+  "readingMinutes": 2,
+  "category": "Overall Finances",
+  "ctaTarget": "dashboard",
+  "ctaLabel": "View Net Worth on the Dashboard",
+  "body": "A holding that swings sharply can crowd every other number out of view. While its gain or loss gets your attention, you may barely look at savings, housing deposits, or outstanding debt. A monthly record gives you a reason to widen the view.\n\n## Investment performance and the change in Net Worth\n\nInvestment values can fall while balances elsewhere rise or debts shrink. A gain in investments also tells you little about whether you have enough for your day-to-day needs. Start by identifying what the total includes.\n\nIf an account shows a large percentage return, check how much money that account represents. A large move in a small account and a small move in a large account can have quite different effects on the total.\n\n## Different names can share the same risks\n\nAsk whether some of your holdings depend on similar businesses or markets. To assess diversification, look at how money is spread and which risks overlap. Diversification cannot eliminate the risk of loss. [Investor.gov guide to diversification](https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments)\n\nAssetory's totals and breakdowns reflect what you entered. This month, look away from the most conspicuous holding for a moment and check whether any Accounts or debts escaped your attention.\n\nThis article is educational material about reviewing your overall records and does not recommend changing your allocation or making any specific investment.",
+  "keyPoints": [
+    "Changes in cash balances or debt can make Net Worth move differently from investments.",
+    "The amount in an account affects how much its percentage change matters to the total.",
+    "Several holdings may share the same risks, and diversification still leaves a risk of loss."
+  ],
+  "check": "Beyond the holding you followed most closely, what changed your Net Worth this month?"
+}

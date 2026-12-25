@@ -1,0 +1,19 @@
+{
+  "id": "2027-12-08-costs-to-check",
+  "type": "learn",
+  "publishDate": "2027-12-08",
+  "revision": 1,
+  "title": "Which Costs Are Behind the Return You See?",
+  "summary": "Alongside the price moves, check what recurring costs are called and how they are calculated.",
+  "readingMinutes": 3,
+  "category": "Investment Costs",
+  "ctaTarget": "portfolio",
+  "ctaLabel": "Review How You Enter Amounts in Investment",
+  "body": "Market values change often enough to catch your eye. A cost line may be something you read once and move past. At year-end, take a look at what you paid alongside how much your holdings moved.\n\n## Identify the cost and its basis\n\nLook at fees charged when trading separately from expenses you pay while holding the product. The types of charges and how they are calculated can vary, and costs affect investment results. [Investor.gov guide to fees and expenses](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated)\n\nFor illustration, 1% of KRW 1 million is KRW 10,000. In practice, a cost may not be charged just once on the amount you originally invested. Use the product documentation to check the amount it applies to, over what period, and how it is charged.\n\n## Is the cost already included?\n\nCheck whether the product's market value or reported return already reflects the cost. Subtracting a fee that has already been deducted distorts the result. A figure presented before costs can also differ from what you actually keep.\n\nThe aim is to understand how the reported figure was calculated. If you are unsure, leave a question for the financial institution or look it up in the product documents. Taxes can vary by person and product. This exercise specifies no tax rate or method.\n\n## Use a consistent basis in your records\n\nWhen you enter Principal and market value in Assetory, note where you got the amounts so you can compare with next month. The app does not automatically track per-trade costs. Keep any extra calculations separate from the amounts you enter.\n\nCosts still matter when a return looks high, and a low cost alone cannot tell you whether a product fits your plans. For this year-end review, verify the name of one cost and how it is calculated.\n\nThis article is educational material about costs. It does not recommend any investment, rank products, or provide tax advice.",
+  "keyPoints": [
+    "Charges may arise when trading or while you own the product.",
+    "Check what amount and time period each cost is based on.",
+    "Avoid subtracting costs already reflected in the market value."
+  ],
+  "check": "Can you explain the charges on an investment, how they are calculated, and whether the market value already reflects them?"
+}

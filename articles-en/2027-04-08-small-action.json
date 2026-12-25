@@ -1,0 +1,19 @@
+{
+  "id": "2027-04-08-small-action",
+  "type": "learn",
+  "publishDate": "2027-04-08",
+  "revision": 1,
+  "title": "One Small Thing You Can Do After Learning Something",
+  "summary": "Put what you learned to work by checking a record, looking something up, or saving a backup.",
+  "readingMinutes": 3,
+  "category": "Putting Learning Into Practice",
+  "ctaTarget": "records",
+  "ctaLabel": "Review This Month's Record",
+  "body": "A good article can make you want to do something right away, even if you have no investment in mind. It can be hard to get started when putting something into practice feels like a big decision. Choose a task you can verify and finish today.\n\n## Pick a task with a clear endpoint\n\nManaging your assets better is a broad goal. Verifying this month's balances or writing down how you entered Principal for one account is more concrete. Either can help you understand your records without buying anything.\n\nIf you loaded an earlier record, check that the amounts are still correct. Confirm an unchanged balance before selecting **Mark Complete**. If you are missing an amount, leave it open for follow-up so the record reflects what you actually know.\n\n## Check what you learned\n\nYou can run a hypothetical calculation, read an official source, or look up unfamiliar terms without testing the lesson with real money. A single investment result is a poor measure of what you learned.\n\nUse a concrete action as your measure of progress. A note that you found the cost section in the product documents or answered a question from an earlier memo gives you an action you can repeat.\n\n## Finish one thing this month\n\nAfter you **Finalize** a record in Assetory, saving a JSON backup somewhere safe is one small action you can take. It helps you look after records stored on your device. Pick something you can finish before next month.\n\nA small action cannot guarantee a good investment result. It can turn a vague intention into something you know you checked.\n\nThis article is educational material about recordkeeping and does not recommend starting or expanding any investment.",
+  "keyPoints": [
+    "What you learn can lead to several kinds of action, including checking records.",
+    "Verifying an account balance or organizing a note gives you something concrete to do.",
+    "Choose a small task whose completion you can check."
+  ],
+  "check": "What is one thing you can do for your finances today without moving any money?"
+}

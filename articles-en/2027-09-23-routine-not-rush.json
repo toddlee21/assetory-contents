@@ -1,0 +1,19 @@
+{
+  "id": "2027-09-23-routine-not-rush",
+  "type": "insight",
+  "publishDate": "2027-09-23",
+  "revision": 1,
+  "title": "Build a Routine You Can Keep",
+  "summary": "Look at how you carry the record forward from month to month alongside how often you check prices.",
+  "readingMinutes": 2,
+  "category": "Recordkeeping",
+  "ctaTarget": "records",
+  "ctaLabel": "Continue This Month's Record",
+  "body": "Wanting to do well at investing can make you feel you should keep doing something. Opening the app or looking up news can be reassuring. How often you check may tell you little about how much you understand.\n\n## What you gain from a regular date\n\nAssetory is designed for recording your financial position at chosen times. You can check and record your current amounts on the 1st of the month and, if you need it, on the 16th. Keeping a consistent basis makes the records comparable without asking you to remember every move in between.\n\nReview important contracts or changes in your life when they need attention. The recording schedule gives you a small routine for the Snapshots themselves, so you do not have to decide from scratch whether to make a record each time.\n\n## If you miss a month\n\nA gap is no reason to give up or fill in an estimate. If you cannot verify a past value, leave it open and record what you can verify now. Showing that a record is missing is a fair account of what you know.\n\nSet a short sequence that helps you finish this month. For example, verify the account amounts, write a line of notes, select **Mark Complete** for the entries, choose **Finalize Record**, and save a JSON backup.\n\nA consistent record shows what you have checked using the same basis, even if you spent little time opening the app between records.\n\nThis article is educational material about recordkeeping routines. It does not recommend an investment or limit investment reviews to specific dates.",
+  "keyPoints": [
+    "You can keep comparable Snapshots on regular dates without tracking every change.",
+    "If a past amount cannot be verified, leave the gap and start with the current amount.",
+    "Use a sequence you can repeat, from confirming balances to saving the backup."
+  ],
+  "check": "Which habit do you want to keep up, checking prices or recording assets on a consistent basis?"
+}

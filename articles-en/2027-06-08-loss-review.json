@@ -1,0 +1,19 @@
+{
+  "id": "2027-06-08-loss-review",
+  "type": "learn",
+  "publishDate": "2027-06-08",
+  "revision": 1,
+  "title": "Four Things to Record When Reviewing a Loss",
+  "summary": "Write down what changed and what to check next, in enough detail to use the note again.",
+  "readingMinutes": 3,
+  "category": "Decision Review",
+  "ctaTarget": "records",
+  "ctaLabel": "Leave a Review Note in Monthly Record",
+  "body": "A loss can make you want to close the record quickly. It can also send you into a long list of things you think you did wrong. Use the review to prepare for the next check by writing down four things.\n\n## Start with the observed result\n\nFirst, record the Principal, market value, and record date you verified. An expected price or a missed trade is a different kind of number. If you withdrew money, distinguish a drop in the balance caused by the withdrawal from an investment loss. Assetory does not calculate transactions automatically, so add any explanation you need.\n\n## Reconstruct what you knew at the time\n\nSecond, write down what you knew when you made the decision. Keep facts you learned later out of that account. Reread any earlier notes for assumptions you made and questions you had not answered.\n\nThird, record what changed afterward. Consider new information, any change in when you need the money, and whether you acted differently from your original criteria. You can acknowledge these changes without having to lay all the blame on yourself or on outside events.\n\n## Pick one item to check next time\n\nFourth, choose an action that you can repeat and verify. Checking a cost before the next record or writing down when you plan to use the money is more concrete than resolving to do better. Keep the action separate from any urge to trade to recover the loss immediately.\n\nA review cannot guarantee the next result. If you need time, return to the record when you feel calmer. Keep the information your future self can use and give yourself room to leave self-criticism aside.\n\nAfter you Finalize this month's record, use the next record to add an explanation. The two records preserve how you thought then and how you think now.\n\nThis article is educational material about keeping and reviewing records and does not recommend any trade to recover losses.",
+  "keyPoints": [
+    "Keep the observed result separate from the reasoning you used at the time.",
+    "Review changes in the market and changes in your own actions.",
+    "Choose one specific action you can repeat at your next review."
+  ],
+  "check": "What is one question about this loss that you can check the same way next month?"
+}

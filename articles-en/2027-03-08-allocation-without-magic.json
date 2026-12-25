@@ -1,0 +1,19 @@
+{
+  "id": "2027-03-08-allocation-without-magic",
+  "type": "learn",
+  "publishDate": "2027-03-08",
+  "revision": 1,
+  "title": "What Should Each Part of Your Allocation Do?",
+  "summary": "Before adopting a popular percentage, consider what each portion of your money is for and what plan you can maintain.",
+  "readingMinutes": 3,
+  "category": "Asset Allocation",
+  "ctaTarget": "portfolio",
+  "ctaLabel": "Review Your Allocation in Investment",
+  "body": "You may hear that stocks and cash should each take half, or that certain assets belong in fixed proportions. A simple ratio can make it easier to start planning. Whether it fits depends on what you need the money to do.\n\n## Give the money a role before assigning percentages\n\nAsset allocation is the plan for dividing money among different assets. An appropriate mix can vary with your goals, investment horizon, and ability to handle risk. [Investor.gov beginner's guide to asset allocation](https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset)\n\nStart with the roles your money plays. Some may be for upcoming expenses, some for unexpected needs, and some for a distant or undetermined purpose. Two Accounts with different names can still serve the same role.\n\n## Weights can move on their own\n\nSuppose two assets are worth KRW 5 million each. Each starts at half the total. If one rises to KRW 6 million and the other stays the same, the first is now about 54.5% of the KRW 11 million total. A market value change can alter the weights even if you never move any money.\n\nThe example helps you distinguish an intentional change from one driven by prices. It gives no target weight or timetable for rebalancing. Costs and personal circumstances matter when deciding whether to adjust the allocation.\n\n## Check what the total includes\n\nThe weights in Assetory's Investment screen use the market values in the selected investment record. An allocation across all your assets, including a housing deposit or other assets, may look different. On the Dashboard, check which Accounts you include in the main total.\n\nAfter reviewing the weights, record why you chose the mix and what you would revisit if your plans changed. Use a basis you can check again next month, even if the resulting percentages look less tidy.\n\nThis article is educational material about asset allocation and does not recommend specific assets or percentages.",
+  "keyPoints": [
+    "Asset allocation is a plan for spreading money across different assets.",
+    "The appropriate mix depends on your goals, timeline, and ability to handle risk.",
+    "Record a change in weights separately from a change in goals."
+  ],
+  "check": "Can you explain your allocation in terms of what the money is for and when you might use it?"
+}

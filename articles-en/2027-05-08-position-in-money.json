@@ -1,0 +1,19 @@
+{
+  "id": "2027-05-08-position-in-money",
+  "type": "learn",
+  "publishDate": "2027-05-08",
+  "revision": 1,
+  "title": "How Much Money Does a 10% Move Represent?",
+  "summary": "Convert a percentage change into money to see what the size of a holding means for you.",
+  "readingMinutes": 3,
+  "category": "Understanding Amounts",
+  "ctaTarget": "portfolio",
+  "ctaLabel": "Check Market Value and Weights in Investment",
+  "body": "A 10% return is easy to read. Ten percent of KRW 1 million and ten percent of KRW 50 million can mean very different things for your plans. Convert the percentage to money to get a better sense of the size of the holding.\n\n## Same percentage, different amounts\n\nThe arithmetic is hypothetical. Ten percent of KRW 1 million is KRW 100,000, and ten percent of KRW 50 million is KRW 5 million. Those figures illustrate how scale changes the amount. They give no forecast and set no acceptable loss.\n\nAn unfamiliar amount may provoke a strong reaction. Before drawing a conclusion, ask which planned expenses would be affected and whether you would need to move money from somewhere else.\n\n## Which total are you using?\n\nThe denominator matters when calculating a holding's weight. Its share of a single investment account may differ from its share of all holdings in Investment or of your total assets, including a housing deposit.\n\nAssetory's Investment breakdown uses the market values of the holdings in that record. For the broader picture, check the Dashboard for included Accounts and liabilities. The Investment breakdown does not analyze risk across all your assets.\n\n## Keep hypothetical values out of the Snapshot\n\nLabel your calculations as hypothetical. Mixing them with observed market values would make the records less reliable. Put the current values you verified in the Snapshot and keep hypothetical changes in a separate note or calculation.\n\nUse the exercise to read the percentage as money you can relate to your plans, without treating the answer as an instruction to invest more or less. Next time you see a large percentage move, look up the amount that changed too.\n\nThis article is educational material about understanding numbers and does not recommend allocation weights or stop-loss levels.",
+  "keyPoints": [
+    "The same percentage move has a different impact depending on the amount held.",
+    "A hypothetical loss illustrates the math and gives no forecast or stop-loss level.",
+    "Check which Accounts are included in the total behind a weight."
+  ],
+  "check": "If your largest holding fell by the amount you assumed, how would that affect your overall records and everyday plans?"
+}

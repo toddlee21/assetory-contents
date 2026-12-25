@@ -1,0 +1,19 @@
+{
+  "id": "2027-07-23-index-and-my-return",
+  "type": "insight",
+  "publishDate": "2027-07-23",
+  "revision": 1,
+  "title": "Why Might Your Return Differ From the Index?",
+  "summary": "Check the time period, currency, costs, and cash flows before comparing performance.",
+  "readingMinutes": 2,
+  "category": "Performance Comparisons",
+  "ctaTarget": "dashboard",
+  "ctaLabel": "Review the Basis for Comparison on the Dashboard",
+  "body": "If your account return differs from the index gain reported in the news, it is natural to wonder why, especially if you invested in the same market. Start with what each number measures.\n\n## Are the numbers answering the same question?\n\nYou may have invested over a different period from the one used for the index. A change measured in U.S. dollars may also differ from the result converted to Korean won (KRW). Check product costs, whether dividends are included, and when you added or withdrew money.\n\nPast performance does not guarantee future results. Check the costs and calculation method when you review product performance. [Investor.gov guide to reading performance and fees](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read-0)\n\n## What is included in your record?\n\nAssetory shows a simple measure of performance from the difference between the Principal and market value you entered. It does not calculate a return that automatically accounts for the timing of all your cash flows. A month-to-month change in Net Worth can also reflect things besides investment performance.\n\nBefore using the screen as a scorecard against the market, look at the scope of the record and the time period. Check whether Principal increased compared with last month and whether debt or other assets changed.\n\n## Make the comparison useful\n\nYou can compare the numbers and still keep your judgment open until you know which conditions match. If you have yet to check the basis, leave a short note to that effect this month.\n\nThis article is educational material about performance comparisons and does not recommend any specific index or investment product.",
+  "keyPoints": [
+    "Index and account returns can reflect different periods, currencies, dividends, and costs.",
+    "Assetory shows a simple comparison based on the Principal and market value you enter.",
+    "Check for cash flows and other changes before evaluating a decision from the comparison."
+  ],
+  "check": "Are the returns you compared based on the same period, currency, and treatment of costs?"
+}

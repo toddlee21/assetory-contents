@@ -1,0 +1,19 @@
+{
+  "id": "2027-10-08-fair-comparison",
+  "type": "learn",
+  "publishDate": "2027-10-08",
+  "revision": 1,
+  "title": "Four Checks Before You Compare Returns",
+  "summary": "Check for differences in period, currency, scope, and cash flows even when the numbers look similar.",
+  "readingMinutes": 3,
+  "category": "Performance Comparisons",
+  "ctaTarget": "dashboard",
+  "ctaLabel": "Check Your Recording Basis on the Dashboard",
+  "body": "Seeing someone else's high return can make your own assets feel slow to grow. A comparison can help you decide what to learn. Before treating the figures as scores on the same scale, make four checks.\n\n## Period and currency\n\nFirst, check the start and end dates. Different start dates can show different changes even for the same asset. Look for whether the figure covers the current year or the period since purchase.\n\nSecond, check the currency. A return measured in a foreign currency can differ from the return after conversion to Korean won (KRW). Even if the two investments have the same name, check the basis and date of any conversion.\n\n## Scope and method\n\nThird, find out whether the figure covers all assets, selected Accounts, or a few holdings. A particularly successful investment can be easy to mistake for the growth of someone's entire portfolio. The meaning of your own number also depends on which Accounts it includes.\n\nFourth, check how the calculation treats costs and the timing of deposits and withdrawals. If that information is unavailable, leave the comparison open. Missing details give you no reason to suspect someone else's figures or discount your own.\n\n## Take what you can use\n\nThe simple performance measure in Assetory and a calculation that accounts for the timing of transactions may answer different questions. Check the difference between the Principal and market value you entered and read that figure in the context of how it was calculated.\n\nWhen conditions differ, you can still learn from actions such as keeping regular records or checking the date of the underlying data. Use the comparison to clarify your own basis for review.\n\nThis article is educational material about performance comparisons. It does not recommend any specific investment or guarantee that anyone else's results can be repeated.",
+  "keyPoints": [
+    "Start by checking the time period and currency.",
+    "Find out whether the figure covers all assets or shows only selected holdings.",
+    "Check how costs and cash flows are reflected in the calculation."
+  ],
+  "check": "What differs between the conditions behind a return you recently admired and the conditions behind your own record?"
+}
